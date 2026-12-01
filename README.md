@@ -39,7 +39,7 @@ free API testing and credits that do not expire.
 ## Requirements
 
 - Magento Open Source or Adobe Commerce 2.4.7 or later, PHP 8.2 to 8.5.
-- A kwtSMS account (free test account, no papers): https://www.kwtsms.com/cportal/signup/
+- A kwtSMS account (free test account, no papers): https://www.kwtsms.com/cportal/signup/?utm_source=magento&utm_medium=readme&utm_campaign=integrations
 
 ## Installation
 
