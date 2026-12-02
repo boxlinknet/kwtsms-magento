@@ -23,6 +23,9 @@ permissions:
 jobs:
   install:
     name: Magento ${{ matrix.magento }} / PHP ${{ matrix.php }}
+    # 2026-12-02 12:05 +03: skip on Dependabot PRs. Dependabot runs get no Actions secrets, so repo.magento.com refused
+    # composer (PRs #16, #17 red). A skipped job counts as passed; run the install by hand after a composer bump. Repo sweep.
+    if: github.actor != 'dependabot[bot]'
     runs-on: ubuntu-latest
     timeout-minutes: 60
     strategy:
