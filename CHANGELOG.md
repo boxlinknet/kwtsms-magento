@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Fixed
+
+- Decimal credit values from the kwtSMS API are kept (balance, credits charged, SMS log); before, a balance of 44.5 was saved as 44. Run setup:upgrade after the update to change the log column.
+
 ## [1.1.2] - 2026-11-12
 
 - Bug fixes.
